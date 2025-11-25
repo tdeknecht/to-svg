@@ -1,0 +1,140 @@
+# Rust/Cargo
+/target/
+Cargo.lock  # For libraries, commit this for binaries
+**/*.rs.bk
+*.pdb
+
+# Build artifacts
+/release/
+/debug/
+
+# Testing
+/tests/fixtures/*.svg  # Generated SVG test outputs
+/tests/temp/
+
+# IDE/Editor files
+## Visual Studio Code
+.vscode/
+*.code-workspace
+
+## IntelliJ IDEA / CLion / RustRover
+.idea/
+*.iml
+*.ipr
+*.iws
+.idea_modules/
+
+## Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+## Vim
+*.swp
+*.swo
+*~
+.*.sw?
+Session.vim
+
+## Emacs
+*~
+\#*\#
+.\#*
+.dir-locals.el
+
+# OS-specific files
+## macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+## Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+## Linux
+.directory
+.Trash-*
+.nfs*
+
+# Profiling and debugging
+perf.data
+perf.data.old
+flamegraph.svg
+*.profdata
+
+# Coverage reports
+/coverage/
+*.profraw
+tarpaulin-report.html
+cobertura.xml
+lcov.info
+
+# Documentation builds
+/target/doc/
+/book/
+
+# Backup files
+*.bak
+*.backup
+*.old
+*.orig
+
+# Temporary files
+*.tmp
+/tmp/
+
+# Log files
+*.log
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Lock files (for tools)
+.cargo-ok
+rustfmt.toml.bak
+
+# Package manager artifacts
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Distribution / packaging
+/dist/
+/build/
+
+# Claude Code plans (optional - uncomment if you don't want to commit plans)
+# .claude/plans/
+
+# Sample/test images (optional - uncomment if you want to exclude test images)
+# *.png
+# *.jpg
+# *.jpeg
+# *.webp
+# !docs/*.png  # But keep documentation images

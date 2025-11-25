@@ -1,0 +1,32 @@
+[package]
+name = "to-svg"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+# Image vectorization - converts raster to vector
+vtracer = "0.6"
+
+# Image loading and manipulation
+image = "0.25"
+
+# TUI framework for interactive terminal UI
+ratatui = "0.28"
+
+# Cross-platform terminal manipulation (backend for ratatui)
+crossterm = "0.28"
+
+# Command-line argument parsing
+clap = { version = "4.5", features = ["derive"] }
+
+# Error handling utilities
+anyhow = "1.0"
+thiserror = "2.0"
+
+[profile.release]
+# Optimization settings for smaller, faster binaries
+opt-level = 3          # Maximum optimization
+lto = true             # Link-time optimization for better performance
+codegen-units = 1      # Better optimization (slower compile, faster runtime)
+strip = true           # Remove debug symbols to reduce binary size
+panic = 'abort'        # Smaller binary size
