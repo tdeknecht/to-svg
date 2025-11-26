@@ -5,7 +5,9 @@
       "Bash(source \"$HOME/.cargo/env\")",
       "Bash(cargo build:*)",
       "Bash(cargo:*)",
-      "Bash(rustc:*)"
+      "Bash(rustc:*)",
+      "Bash(gh auth:*)",
+      "Bash(gh issue create:*)"
     ],
     "deny": [],
     "ask": []

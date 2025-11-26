@@ -46,6 +46,14 @@ Before making any architectural or implementation decisions, reference the appro
 - `.prompts/testing-strategies.md` - Unit/integration testing, TUI testing, coverage, CI/CD
   - **Use for**: Writing tests, test organization, testing TUI components, setting up CI
 
+**Version Control:**
+- `.prompts/git-workflow.md` - Git best practices, commit conventions, branch naming, release workflow
+  - **Use for**: Committing changes, creating branches, managing releases, Git operations
+
+**CI/CD & Distribution:**
+- `.prompts/cicd-practices.md` - GitHub Actions, cross-platform builds, binary releases, automation
+  - **Use for**: Setting up CI/CD pipelines, creating releases, distributing binaries, automating workflows
+
 ## Decision Framework
 
 ### When to Reference Which Prompt
@@ -85,6 +93,26 @@ Before making any architectural or implementation decisions, reference the appro
 **Error Handling** →
 1. `.prompts/rust-best-practices.md` - Section 2: Error Handling
 2. `.prompts/security-practices.md` - Section 3: Error Messages (user-facing)
+
+**Committing Code** →
+1. `.prompts/git-workflow.md` - Commit message conventions, atomic commits
+2. Follow conventional commits format (feat, fix, docs, etc.)
+
+**Creating Branches** →
+1. `.prompts/git-workflow.md` - Branch naming strategy
+2. Use descriptive names: feat/feature-name, fix/bug-name
+
+**Setting Up CI/CD** →
+1. `.prompts/cicd-practices.md` - GitHub Actions workflows
+2. `.prompts/testing-strategies.md` - CI testing strategy
+
+**Releasing a Version** →
+1. `.prompts/cicd-practices.md` - Release management, semantic versioning
+2. `.prompts/git-workflow.md` - Tagging releases
+
+**Cross-Platform Builds** →
+1. `.prompts/cicd-practices.md` - Build configuration, target platforms
+2. Test on all target platforms before release
 
 ## Core Working Principles
 
@@ -312,6 +340,10 @@ cross build --release --target x86_64-apple-darwin
 | Process keyboard input | `.prompts/tui-architecture.md` → Section 2 | src/tui/handler.rs |
 | Validate file path | `.prompts/security-practices.md` → Section 1 | src/utils/validation.rs |
 | Write unit tests | `.prompts/testing-strategies.md` → Section 1 | src/converter/config.rs |
+| Commit changes | `.prompts/git-workflow.md` → Commit Convention | - |
+| Create feature branch | `.prompts/git-workflow.md` → Branch Naming | - |
+| Set up CI/CD | `.prompts/cicd-practices.md` → GitHub Actions | .github/workflows/ |
+| Release new version | `.prompts/cicd-practices.md` → Release Management | - |
 
 ## Notes
 
