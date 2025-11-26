@@ -73,6 +73,36 @@ Testing approaches for Rust and TUI applications
 
 ---
 
+### 🔄 [git-workflow.md](./git-workflow.md)
+Git best practices and version control workflow
+
+**Topics:**
+- Conventional commit messages
+- Branch naming conventions
+- Commit granularity and organization
+- Pull request workflow
+- Tagging releases
+- Rust-specific Git patterns
+
+**Use when:** Committing changes, creating branches, preparing releases, managing version control
+
+---
+
+### 🚀 [cicd-practices.md](./cicd-practices.md)
+CI/CD practices for Rust binary distribution
+
+**Topics:**
+- GitHub Actions workflows
+- Cross-platform builds
+- Release automation
+- Binary optimization
+- Package distribution
+- Dependency management
+
+**Use when:** Setting up CI/CD, creating releases, distributing binaries, automating builds
+
+---
+
 ## How to Use These Prompts
 
 ### For Developers
@@ -167,6 +197,10 @@ Keep examples aligned with actual project code.
 | Prevent path traversal | security-practices.md → File System Operations |
 | Write unit tests | testing-strategies.md → Unit Testing |
 | Mock terminal for tests | testing-strategies.md → TUI Testing Challenges |
+| Commit changes | git-workflow.md → Commit Message Convention |
+| Create a branch | git-workflow.md → Branch Naming Strategy |
+| Set up CI/CD | cicd-practices.md → GitHub Actions Workflows |
+| Release a new version | cicd-practices.md → Release Management |
 
 ---
 
